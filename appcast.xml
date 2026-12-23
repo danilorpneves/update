@@ -3,11 +3,11 @@
     <channel>
         <title>Oper Varejo App - Appcast</title>
         <item>
-            <title>Version 2.0.6</title>
-            <description>Melhorias e correções diversas</description>
-            <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+            <title>Version 2.0.8</title>
+            <description>Central de notificação</description>
+            <pubDate>Wed, 23 Dec 2026 09:44:00 +0000</pubDate>
             <enclosure url="https://play.google.com/store/apps/details?id=com.opervarejo.opervarejo_app"
-                       sparkle:version="2.0.6"
+                       sparkle:version="2.0.8"
                        sparkle:os="android" />
         </item>
     </channel>
